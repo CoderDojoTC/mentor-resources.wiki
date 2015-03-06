@@ -21,3 +21,4 @@ Other advice:
 * It's fine if you don't know the answer. Say "That's a great question!  Let's find out the answer together."
 * Even if you do know the answer, rather than just telling them, try to show kids how to find out the answer.
 * If a kid is getting frustrated, suggest they take a break or get a drink of water.  Or just talk about frustration -- "Hey, this is really frustrating, isn't it?  I get frustrated a lot at work too -- coding can be like that.  But it's so cool when you finally get it working."
+* Encourage kids to show off their work to others, and to ask each other questions -- how did you do that?
