@@ -1,0 +1,13 @@
+Welcome to the mentor-resources wiki!  
+
+This wiki will include
+
+* Tips for Mentoring Kids
+
+* Information about CoderDojoTC Events
+
+* Links to the repositories for CoderDojoTC Code Groups are on the ReadMe.md page of this repo.
+
+What else would be useful to you?   Please post an issue here, or contact Matt@CoderDojoTC.org or Rebecca@CoderDojoTC.org
+
+
