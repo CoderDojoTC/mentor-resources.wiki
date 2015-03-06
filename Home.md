@@ -2,7 +2,7 @@ Welcome to the mentor-resources wiki!
 
 This wiki will include
 
-* Tips for Mentoring Kids
+* [Tips for Mentoring Kids](https://github.com/CoderDojoTC/mentor-resources/wiki/Tips-for-Mentoring-Kids)
 
 * [Information about CoderDojoTC Events](https://github.com/CoderDojoTC/mentor-resources/wiki/Info-on-CoderDojoTC-events)
 
