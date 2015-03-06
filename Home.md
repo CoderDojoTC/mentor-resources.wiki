@@ -4,7 +4,7 @@ This wiki will include
 
 * Tips for Mentoring Kids
 
-* Information about CoderDojoTC Events
+* [Information about CoderDojoTC Events](https://github.com/CoderDojoTC/mentor-resources/wiki/Info-on-CoderDojoTC-events)
 
 * Links to the repositories for CoderDojoTC Code Groups are on the ReadMe.md page of this repo.
 
