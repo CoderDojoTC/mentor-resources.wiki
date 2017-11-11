@@ -1,5 +1,3 @@
-# Welcome and Orientation
-
 ## Introductions
 
 Have everyone introduce themselves and make it fun by asking for something like a favorite food or vacation spot. Be creative!
